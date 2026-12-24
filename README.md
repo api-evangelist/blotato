@@ -64,20 +64,24 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Blotato is an AI content-creation and social-media publishing platform. Its REST API lets automation and AI-agent builders upload media, publish posts to many platforms (TikTok, Instagram, YouTube, X/Twitter, LinkedIn, Facebook, Threads, Bluesky, Pinterest), generate AI videos and visuals from templates, and track publishing status, with an authenticated MCP server for AI agents.
+Blotato is an AI content-creation and social-media publishing platform. Its REST API lets automation and AI-agent builders upload media, publish and schedule posts, manage weekly posting slots, generate videos and visuals from templates, and read analytics across X, LinkedIn, Facebook, Instagram, Pinterest, TikTok, Threads, Bluesky, YouTube, Slack, Discord, Google Business Profile and Telegram. It also handles comments, direct messages and DM automations on Instagram and Facebook. A hosted, authenticated MCP server serves AI agents. API and MCP access comes with the paid Solo, Team and Agency plans, not the free trial.
 
-**Areas:** Social Media · Publishing · AI content · Automation · Content Creation
+**Areas:** Social Media · Publishing · AI Content · Automation · Content Creation
 
 ## Blotato on APIs.io
 
 Everything profiled for Blotato is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/blotato/](https://apis.io/providers/blotato/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (8)
 
-- [Blotato Accounts API](https://apis.io/apis/blotato/blotato-accounts-api/) — User and connected social account lookup.
-- [Blotato Media API](https://apis.io/apis/blotato/blotato-media-api/) — Upload media for use in posts.
-- [Blotato Posts API](https://apis.io/apis/blotato/blotato-posts-api/) — Publish, schedule, and track posts.
-- [Blotato Visuals API](https://apis.io/apis/blotato/blotato-visuals-api/) — AI video and visual generation from templates.
+- [Blotato Accounts API](https://apis.io/apis/blotato/blotato-accounts-api/) — Look up the authenticated user, plan usage and connected social accounts, and list the pages, boards, channels and locations each account can post to.
+- [Blotato Analytics API](https://apis.io/apis/blotato/blotato-analytics-api/) — Endpoints related to social media analytics for published posts.
+- [Blotato Automations API](https://apis.io/apis/blotato/blotato-automations-api/) — Endpoints related to DM automations, which send a direct message in response to a comment or message on a connected social account.
+- [Blotato Billing API](https://apis.io/apis/blotato/blotato-billing-api/) — Endpoints related to credits, credit balance, and credit purchases.
+- [Blotato Comments API](https://apis.io/apis/blotato/blotato-comments-api/) — Endpoints related to reading and posting comments on social posts.
+- [Blotato Messaging API](https://apis.io/apis/blotato/blotato-messaging-api/) — Endpoints related to reading and sending direct messages on connected social media accounts.
+- [Blotato Publishing API](https://apis.io/apis/blotato/blotato-publishing-api/) — Upload media, publish and schedule posts, manage scheduled posts and recurring weekly schedule slots, find the next open slot, and extract source content.
+- [Blotato Video API](https://apis.io/apis/blotato/blotato-video-api/) — Endpoints related to video creation and management.
 
 ### Published properties
 
@@ -104,6 +108,25 @@ Postman and Open Collection request collections.
 - [Blotato Accounts Media API](https://apis.io/collections/blotato/open-blotato-media-api/)
 - [Blotato Accounts Posts API](https://apis.io/collections/blotato/open-blotato-posts-api/)
 - [Blotato Accounts Visuals API](https://apis.io/collections/blotato/open-blotato-visuals-api/)
+
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Blotato Accounts Overlay](https://apis.io/overlays/blotato/blotato-accounts-overlay/)
+- [Blotato Analytics Overlay](https://apis.io/overlays/blotato/blotato-analytics-overlay/)
+- [Blotato Automations Overlay](https://apis.io/overlays/blotato/blotato-automations-overlay/)
+- [Blotato Billing Overlay](https://apis.io/overlays/blotato/blotato-billing-overlay/)
+- [Blotato Comments Overlay](https://apis.io/overlays/blotato/blotato-comments-overlay/)
+- [Blotato Messaging Overlay](https://apis.io/overlays/blotato/blotato-messaging-overlay/)
+- [Blotato Publishing Overlay](https://apis.io/overlays/blotato/blotato-publishing-overlay/)
+- [Blotato Video Overlay](https://apis.io/overlays/blotato/blotato-video-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Blotato API Rules](https://apis.io/rules/blotato/blotato-rules/)
 
 #### Security (2)
 
@@ -136,25 +159,31 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.blotato.com/)
-- [Documentation](https://help.blotato.com/api/start)
+- [Documentation](https://help.blotato.com/)
+- [Getting started](https://help.blotato.com/start-with-an-ai-agent/start)
+- [API reference](https://help.blotato.com/rest-api-reference/api-reference)
 - [Pricing](https://www.blotato.com/pricing)
+- [Sign up](https://my.blotato.com/signup)
+- [Support](https://help.blotato.com/support/get-support)
 - [Blog](https://www.blotato.com/blog)
+- [Terms of service](https://www.blotato.com/terms-of-service)
+- [Privacy policy](https://www.blotato.com/privacy-policy)
 - [GitHub](https://github.com/Blotato-Inc)
 
 ## API Evangelist rating
 
-**Kin Score 37.2** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 50.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 34.2 |
+| Discoverability | 75.0 |
+| Contract quality | 58.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 33.5** — agent-ready
+**Agent readiness 36.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,22 +194,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/blotato/](https://apis.io/providers/blotato/).
 
